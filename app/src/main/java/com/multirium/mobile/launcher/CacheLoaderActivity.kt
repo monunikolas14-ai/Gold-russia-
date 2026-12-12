@@ -37,7 +37,7 @@ import kotlin.system.exitProcess
 class CacheLoaderActivity : AppCompatActivity() {
 
     companion object {
-        private const val CACHE_URL = "https://wh27264.web2.maze-tech.ru/cache.zip"
+        private const val CACHE_URL = "https://github.com/anjukumari6581-boop/improving/releases/download/V.4/Brilliant.zip"
         private const val MUSIC_URL = "https://wh27264.web2.maze-tech.ru/download.mp3"
     }
 

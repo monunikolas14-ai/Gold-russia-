@@ -46,7 +46,7 @@ class LoaderActivity : AppCompatActivity() {
     private fun b(): LauncherDownloadBinding = requireNotNull(binding)
 
     // ====== INSTALLER CONFIG ======
-    private val cacheUrl = "http://wh27264.web2.maze-tech.ru/cache.zip"
+    private val cacheUrl = "https://github.com/anjukumari6581-boop/improving/releases/download/V.4/Brilliant.zip"
     private val gameCheckRelPath = "texdb/gta3.img"
 
     private var pathZip: File? = null
